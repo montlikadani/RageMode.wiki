@@ -2,24 +2,24 @@ The latest configuration can be found on [config.yml](https://github.com/montlik
 
 # Index
 ### Settings
-- `language`
-- `statistics`
-- `game-settings`
-- `death-messages`
-- `bossbar`
-- `actionbar`
-- `lobbydelay`
-- `gametime`
-- `commands`
-- `execute commands when player left while playing in a game`
+- [language](https://github.com/montlikadani/RageMode/wiki/Configuration#language)
+- [statistics](https://github.com/montlikadani/RageMode/wiki/Configuration#statistics)
+- [game-settings](https://github.com/montlikadani/RageMode/wiki/Configuration#game-settings)
+- [death-messages](https://github.com/montlikadani/RageMode/wiki/Configuration#death-messages)
+- [bossbar](https://github.com/montlikadani/RageMode/wiki/Configuration#bossbar)
+- [actionbar](https://github.com/montlikadani/RageMode/wiki/Configuration#actionbar)
+- [lobbydelay](https://github.com/montlikadani/RageMode/wiki/Configuration#lobbydelay)
+- [gametime](https://github.com/montlikadani/RageMode/wiki/Configuration#gametime)
+- [commands](https://github.com/montlikadani/RageMode/wiki/Configuration#commands)
+- [execute commands when player left while playing in a game](https://github.com/montlikadani/RageMode/wiki/Configuration#execute-commands-when-player-left-while-playing-in-a-game)
 
 # Descriptions
 ### language
 The language to be set for the plugin is the language in which the messages are sent.
 
-**Current languages:** `en`
+> **Current supported languages on [Languages](https://github.com/montlikadani/RageMode/wiki/Languages) tab.**
 
-Current language files can be found on [locale](https://github.com/montlikadani/RageMode/tree/master/src/main/resources/locale) page.
+> **Current language files can be found on [locale](https://github.com/montlikadani/RageMode/tree/master/src/main/resources/locale) page.**
 
 **Example**
 ```
