@@ -7,4 +7,4 @@
 ## Supported languages
 Language | Author
 ------------ | ------------- |
-[en](https://github.com/montlikadani/RageMode/tree/master/src/main/resources/locale) | [montlikadani](https://github.com/montlikadani)
+[en](https://github.com/montlikadani/RageMode/blob/master/src/main/resources/locale/locale_en.yml) | [montlikadani](https://github.com/montlikadani)
