@@ -2,15 +2,15 @@
 Here you find all the information about setting up the game. The game must be set up with the following commands:
 
 ### Index
-- adds a game
-- sets a lobby
-- sets lobby delay
-- adds spawn points
-- sets game time
-- sets global messages
-- sets actionbar
-- sets bossbar
-- create/remove/teleport hologram
+- [adds a game](https://github.com/montlikadani/RageMode/wiki/Setup#adds-a-game)
+- [sets a lobby](https://github.com/montlikadani/RageMode/wiki/Setup#sets-a-lobby)
+- [sets lobby delay](https://github.com/montlikadani/RageMode/wiki/Setup#sets-lobby-delay)
+- [adds spawn points](https://github.com/montlikadani/RageMode/wiki/Setup#adds-spawn-points)
+- [sets game time](https://github.com/montlikadani/RageMode/wiki/Setup#sets-game-time)
+- [sets global messages](https://github.com/montlikadani/RageMode/wiki/Setup#sets-global-messages)
+- [sets actionbar](https://github.com/montlikadani/RageMode/wiki/Setup#sets-actionbar)
+- [sets bossbar](https://github.com/montlikadani/RageMode/wiki/Setup#sets-bossbar)
+- [create/remove/teleport hologram](https://github.com/montlikadani/RageMode/wiki/Setup#createremoveteleport-hologram)
 
 _Some argument types_
 
@@ -54,4 +54,6 @@ _Some argument types_
 /rm bossbar <gameName> <true|false> - If this is set, the player gets a bossbar message, for example, if he/she gets points or joined the game. This is also not necessary because it exists in the configuration.
 
 ### Create/remove/teleport hologram
+:warning: This requires the [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) plugin!
+
 /rm holostats (holo) add/remove/tp - Add/remove a hologram. You can create more, as they are saved to a file so that it will not be lost after the server restarts. You can teleport the command to a given hologram.
