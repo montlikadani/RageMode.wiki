@@ -217,8 +217,6 @@ This will execute the console commands when the player has left the current game
 game:
   global:
     run-commands-for-player-left-while-playing:
-      enable: true
-      commands:
-      - "tell &cWhy you left, while you play?"
+    - "tell &cWhy you left, while you play?"
       ...
 ```
