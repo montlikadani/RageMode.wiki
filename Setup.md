@@ -10,7 +10,7 @@ Here you find all the information about setting up the game. The game must be se
 - [sets global messages](https://github.com/montlikadani/RageMode/wiki/Setup#sets-global-messages)
 - [sets actionbar](https://github.com/montlikadani/RageMode/wiki/Setup#sets-actionbar)
 - [sets bossbar](https://github.com/montlikadani/RageMode/wiki/Setup#sets-bossbar)
-- [create/remove/teleport hologram](https://github.com/montlikadani/RageMode/wiki/Setup#createremoveteleport-hologram)
+- [create/remove hologram](https://github.com/montlikadani/RageMode/wiki/Setup#createremove-hologram)
 
 _Some argument types_
 
@@ -53,7 +53,7 @@ _Some argument types_
 
 /rm bossbar <gameName> <true|false> - If this is set, the player gets a bossbar message, for example, if he/she gets points or joined the game. This is also not necessary because it exists in the configuration.
 
-### Create/remove/teleport hologram
+### Create/remove hologram
 :warning: This requires the [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) plugin!
 
-/rm holostats (holo) add/remove/tp - Add/remove a hologram. You can create more, as they are saved to a file so that it will not be lost after the server restarts. You can teleport the command to a given hologram.
+/rm holostats (holo) add/remove - Add/remove a hologram. You can create more, as they are saved to a file so that it will not be lost after the server restarts.
