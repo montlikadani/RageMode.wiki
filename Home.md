@@ -13,7 +13,6 @@ The source code is free, so you can modify it.
 ### I would like to help fix the bugs
 If you want to fix the listed or **Issues** page bugs/enchancements, you can edit something in a .jar file, compare and create a [Pull Request](https://help.github.com/articles/about-pull-requests/).
 
-:warning: For this plugin, I do not use Maven and will not be added.
 ### I would like to report a bug or an issue
 Before reporting a bug or issue, please make sure that the issue is actually being caused by or related to RageMode. I get a lot of reports which are caused by other software - please double check!
 
