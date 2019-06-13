@@ -67,7 +67,7 @@ The event is called when a game end.
 **Example**
 ```java
 @EventHandler
-public void onGameStart(GameStartEvent event) {
+public void onGameStop(GameStopEvent event) {
     String[] players = event.getPlayers();
     for (String playerUUID : players) {
         Player player = Bukkit.getPlayer(UUID.fromString(playerUUID));
