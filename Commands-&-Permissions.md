@@ -12,6 +12,8 @@ Command | Description | Permission | Default
 /rm leave | Leave the current game. | ragemode.help.playercommands or ragemode.leave | true
 /rm showstats [player] | Shows the player statistics. | ragemode.help.playercommands or ragemode.stats | true
 /rm listgames | Lists all available games. | ragemode.help.playercommands or ragemode.list | true
+/rm spectate <_gameName_> | Switch to spectate mode to see what happens in that game. | ragemode.help.playercommands or ragemode.spectate | true
+/rm admin | Shows the admin commands. | ragemode.admin.help | false
 
 ## `Admin commands`
 Command | Description | Permission | Default
@@ -26,6 +28,7 @@ Command | Description | Permission | Default
 /rm addgame <_gameName_> <_maxPlayers_> | Adds a new game. | ragemode.admin.addgame | false
 /rm setlobby <_gameName_> | Sets the lobby spawn for the game. | ragemode.admin.setlobby | false
 /rm addspawn <_gameName_> | Adds a new spawn location. | ragemode.admin.addspawn | false
+/rm editspawn <_gameName_> <_id_> | Modify the game spawns from id. | ragemode.admin.editspawn | false
 /rm holostats <add/remove/tp> | Adds/remove or teleport a new hologram. | ragemode.admin.holostats | false
 /rm actionbar <_gameName_> <true/false> | Actionbar on/off which display on the game. | ragemode.admin.setactionbar | false
 /rm bossbar <_gameName_> <true/false> | Bossbar on/off which display on the game. | ragemode.admin.setbossbar | false
@@ -36,6 +39,7 @@ Command | Description | Permission | Default
 /rm removegame <_gameName_> | Removes the specified game. | ragemode.admin.removegame | false
 /rm kick <_gameName_> <_player_> | Kick a player from the game. | ragemode.admin.kick | false
 /rm forcestart <_gameName_> | Forces the specified game to start. | ragemode.admin.forcestart | false
+/rm points <set/add/take> <_player_> <_amount_> | Changes the player points. | ragemode.admin.points | false
 
 ### Other permissions
 - ragemode.vip - Gives access to the VIP functions.
