@@ -1,9 +1,31 @@
 ## Events
+- [GameCreateEvent](https://github.com/montlikadani/RageMode/wiki/API#GameCreateEvent)
+- [GameDeleteEvent](https://github.com/montlikadani/RageMode/wiki/API#GameDeleteEvent)
 - [GameJoinAttemptEvent](https://github.com/montlikadani/RageMode/wiki/API#GameJoinAttemptEvent) (cancellable)
 - [GameLeaveAttemptEvent](https://github.com/montlikadani/RageMode/wiki/API#GameLeaveAttemptEvent)
 - [GameStartEvent](https://github.com/montlikadani/RageMode/wiki/API#GameStartEvent)
 - [GameStopEvent](https://github.com/montlikadani/RageMode/wiki/API#GameStopEvent)
 
+### GameCreateEvent
+The event is called when creates a new game.
+
+**Example**
+```java
+@EventHandler
+public void onGameCreate(GameCreateEvent e) {
+    // do something
+}
+```
+### GameDeleteEvent
+The event is called when deletes a game.
+
+**Example**
+```java
+@EventHandler
+public void onGameDelete(GameDeleteEvent ev) {
+    // do something
+}
+```
 ### GameJoinAttemptEvent
 The event is called when a player join a game.
 
@@ -15,7 +37,6 @@ public void onGameJoin(GameJoinAttemptEvent event) {
     event.setCancelled(true);
 }
 ```
-
 ### GameLeaveAttemptEvent
 The event is called when a player leave from the game.
 
@@ -26,7 +47,6 @@ public void onGameLeave(GameLeaveAttemptEvent event) {
     event.getPlayer().sendMessage("You left the game " + event.getGame());
 }
 ```
-
 ### GameStartEvent
 The event is called when starting the game.
 
@@ -41,7 +61,6 @@ public void onGameStart(GameStartEvent event) {
     }
 }
 ```
-
 ### GameStopEvent
 The event is called when a game end.
 
@@ -56,4 +75,3 @@ public void onGameStart(GameStartEvent event) {
     }
 }
 ```
-
