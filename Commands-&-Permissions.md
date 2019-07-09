@@ -44,4 +44,7 @@ Command | Description | Permission | Default
 /rm removegame <_gameName_> | Removes the specified game. | ragemode.admin.removegame | false
 
 ### Other permissions
-- ragemode.vip - Gives access to the VIP functions.
+- **ragemode.vip** - Gives access to the VIP functions.
+- **ragemode.join.sign** - Gives access to join the game from sign.
+- **ragemode.bypass.disabledcommands** - Allows to the player to execute the disabled commands in game.
+- **ragemode.bypass.spectatorcommands** - Allows to the spectator player to execute the disabled commands in game.
