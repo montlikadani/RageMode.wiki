@@ -2,7 +2,7 @@
 - [GameCreateEvent](https://github.com/montlikadani/RageMode/wiki/API#GameCreateEvent)
 - [GameDeleteEvent](https://github.com/montlikadani/RageMode/wiki/API#GameDeleteEvent)
 - [GameJoinAttemptEvent](https://github.com/montlikadani/RageMode/wiki/API#GameJoinAttemptEvent) (cancellable)
-- [GameLeaveAttemptEvent](https://github.com/montlikadani/RageMode/wiki/API#GameLeaveAttemptEvent)
+- [GameLeaveAttemptEvent](https://github.com/montlikadani/RageMode/wiki/API#GameLeaveAttemptEvent) (cancellable)
 - [GameStartEvent](https://github.com/montlikadani/RageMode/wiki/API#GameStartEvent)
 - [GameStopEvent](https://github.com/montlikadani/RageMode/wiki/API#GameStopEvent)
 
