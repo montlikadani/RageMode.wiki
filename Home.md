@@ -1,7 +1,7 @@
 # RageMode Wiki
 Welcome to the RageMode wiki! Here you can find the most important information about the plugin.
 
-:rocket: The latest downloads can be found on SpigotMC (soon).
+:rocket: The latest downloads can be found on [SpigotMC](https://www.spigotmc.org/resources/69169/).
 
 DEV. & latest versions can be found on [GitHub Releases](https://github.com/montlikadani/RageMode/releases).
 
