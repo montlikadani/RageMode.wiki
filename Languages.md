@@ -8,3 +8,4 @@
 Language | Author
 ------------ | ------------- |
 [en](https://github.com/montlikadani/RageMode/blob/master/src/main/resources/locale/locale_en.yml) | [montlikadani](https://github.com/montlikadani)
+[hu](https://github.com/montlikadani/RageMode/blob/master/src/main/resources/locale/locale_hu.yml) | [montlikadani](https://github.com/montlikadani)
