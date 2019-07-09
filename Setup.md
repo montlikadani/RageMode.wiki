@@ -43,7 +43,7 @@ _Some argument types_
 /rm gametime <gameName> <minutes> - Sets the time of the game. It counts in minutes.
 
 ## Sets global messages
-/rm globalmessages (globalmsgs) <gameName> <true|false> - This sets the player's death message. If this is not set, and if the configuration is specified, if this true, then the one who is in the game will receive the message. If both are false, they will not send a message.
+/rm globalmessages <gameName> <true|false> - This sets the player's death message. If this is not set, and if the configuration is specified, if this true, then the one who is in the game will receive the message. If both are false, they will not send a message.
 
 ## Sets actionbar
 /rm actionbar <gameName> <true|false> - If this is set, the one who is in the game will receive your current rank or kill someone. It is also not necessary to configure because it exists in the configuration.
@@ -56,4 +56,4 @@ _Some argument types_
 ### Create/remove hologram
 :warning: This requires the [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) plugin!
 
-/rm holostats (holo) add/remove - Add/remove a hologram. You can create more, as they are saved to a file so that it will not be lost after the server restarts.
+/rm holostats add/remove - Add/remove a hologram. You can create more, as they are saved to a file so that it will not be lost after the server restarts.
