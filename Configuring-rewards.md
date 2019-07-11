@@ -93,5 +93,7 @@ In this list you can see that it seems a bit complicated, but not. To work prope
 
 `<commandType>:<commandSender>:<command>`
 > commandType (See command type)
+
 > commandSender (console, player)
+
 > command (any command)
