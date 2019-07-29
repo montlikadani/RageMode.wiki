@@ -1,23 +1,19 @@
 In PAPI placeholders: https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders#ragemode
 
 **Current placeholders are:**
-* %kills% - Shows the player kills
-* %axe_kills% - Shows the player axe kills
-* %explosion_kills% - Shows the player explosion kills
-* %knife_kills% - Shows the player knife kills
-* %deaths% - Shows the player deaths
-* %axe_deaths% - Shows the player axe deaths
-* %direct_arrow_deaths% - Shows the player direct arrow deaths
-* %explosion_deaths% - Shows the player explosion deaths
-* %knife_deaths% - Shows the player knife deaths
-* %current_streak% - Shows the current streak
-* %longest_streak% - Shows the longest streak
-* %points% - Shows the player points
-* %games% - Show the player's played games
-* %wins% - Shows the player amount of wins
-* %kd% - Shows the player kills and deaths
-* %rank% - Shows the player currently rank (in number)
-
-**How do I install these placeholders?**
-
-By typing `/papi ecloud download RageMode`
+* %ragemode_kills% - Shows the player kills
+* %ragemode_axe_kills% - Shows the player axe kills
+* %ragemode_explosion_kills% - Shows the player explosion kills
+* %ragemode_knife_kills% - Shows the player knife kills
+* %ragemode_deaths% - Shows the player deaths
+* %ragemode_axe_deaths% - Shows the player axe deaths
+* %ragemode_direct_arrow_deaths% - Shows the player direct arrow deaths
+* %ragemode_explosion_deaths% - Shows the player explosion deaths
+* %ragemode_knife_deaths% - Shows the player knife deaths
+* %ragemode_current_streak% - Shows the current streak
+* %ragemode_longest_streak% - Shows the longest streak
+* %ragemode_points% - Shows the player points
+* %ragemode_games% - Show the player's played games
+* %ragemode_wins% - Shows the player amount of wins
+* %ragemode_kd% - Shows the player kills and deaths
+* %ragemode_rank% - Shows the player currently rank (in number)
