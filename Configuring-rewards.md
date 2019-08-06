@@ -97,3 +97,30 @@ In this list you can see that it seems a bit complicated, but not. To work prope
 > commandSender (console, player)
 
 > command (any command)
+
+### What means the in-game section?
+In this list you can specify commands that should be execute in game such as joining a player, player death message, and can be in chance value.
+
+**Examples:**
+```
+run-commands:
+- chance:50-death:console:msg &cMessage for death!
+```
+**Will send a message to the player with a 50% chance. Chances must be between 0 and 100!**
+
+Command types:
+- death
+- join
+- leave
+- start
+- stop
+
+**Usage:**
+- [ ] - optional
+
+`[chance:<value>]-<commandType>:<commandSender>:<command>`
+> commandType (See command type)
+
+> commandSender (console, player)
+
+> command (any command)
