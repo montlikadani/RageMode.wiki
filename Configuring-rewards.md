@@ -116,7 +116,7 @@ Command types:
 - stop
 
 **Usage:**
-- [ ] - optional
+- _[ ]_ - optional
 
 `[chance:<value>]-<commandType>:<commandSender>:<command>`
 > commandType (See command type)
