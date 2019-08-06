@@ -54,9 +54,9 @@ The event is called when starting the game.
 ```java
 @EventHandler
 public void onGameStart(GameStartEvent event) {
-    String[] players = event.getPlayers();
-    for (String playerUUID : players) {
-        Player player = Bukkit.getPlayer(UUID.fromString(playerUUID));
+    List<String> players = event.getPlayers();
+    for (String uuids : players) {
+        Player player = Bukkit.getPlayer(UUID.fromString(uuids));
         player.sendMessage("The game " + event.getGame() + " has started!");
     }
 }
@@ -68,9 +68,9 @@ The event is called when a game end.
 ```java
 @EventHandler
 public void onGameStop(GameStopEvent event) {
-    String[] players = event.getPlayers();
-    for (String playerUUID : players) {
-        Player player = Bukkit.getPlayer(UUID.fromString(playerUUID));
+    List<String> players = event.getPlayers();
+    for (String uuids : players) {
+        Player player = Bukkit.getPlayer(UUID.fromString(uuids));
         player.sendMessage("The game " + event.getGame() + " has stopped!");
     }
 }
