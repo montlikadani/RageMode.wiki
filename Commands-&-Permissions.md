@@ -10,9 +10,10 @@ Command | Description | Permission | Default
 /ragemode (or /rm) | Help commands list. | ragemode.help.playercommands | true
 /rm join <_gameName_> | Join to the specified game. | ragemode.help.playercommands or ragemode.join | true
 /rm leave | Leave the current game. | ragemode.help.playercommands or ragemode.leave | true
-/rm showstats [player] | Shows the player statistics. | ragemode.help.playercommands or ragemode.stats | true
+/rm stats [player] | Shows the player statistics. | ragemode.help.playercommands or ragemode.stats | true
 /rm listgames | Lists all available games. | ragemode.help.playercommands or ragemode.list | true
 /rm spectate <_gameName_> | Switch to spectate mode to see what happens in that game. | ragemode.help.playercommands or ragemode.spectate | true
+/rm listplayers [game] | Lists all currently playing players. | ragemode.listplayers | true
 /rm admin | Shows the admin commands. | ragemode.admin.help | false
 
 ## `Admin commands`
