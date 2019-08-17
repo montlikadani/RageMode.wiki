@@ -5,6 +5,9 @@
 - [GameLeaveAttemptEvent](https://github.com/montlikadani/RageMode/wiki/API#GameLeaveAttemptEvent) (cancellable)
 - [GameStartEvent](https://github.com/montlikadani/RageMode/wiki/API#GameStartEvent)
 - [GameStopEvent](https://github.com/montlikadani/RageMode/wiki/API#GameStopEvent)
+- [PlayerKickedFromGame](https://github.com/montlikadani/RageMode/wiki/API#PlayerKickedFromGame)
+- [PlayerWinEvent](https://github.com/montlikadani/RageMode/wiki/API#PlayerWinEvent)
+- [RMPlayerKilledEvent](https://github.com/montlikadani/RageMode/wiki/API#RMPlayerKilledEvent)
 
 ### GameCreateEvent
 The event is called when creates a new game.
@@ -73,5 +76,37 @@ public void onGameStop(GameStopEvent event) {
         Player player = Bukkit.getPlayer(UUID.fromString(uuids));
         player.sendMessage("The game " + event.getGame() + " has stopped!");
     }
+}
+```
+### PlayerKickedFromGame
+The event is called when kicked a player from game.
+
+**Example**
+```java
+@EventHandler
+public void onPlayerKickFromGame(PlayerKickedFromGame event) {
+    event.getTarget().sendMessage("You were kicked from " + event.getGame() + " game! By: " + event.getBySender());
+}
+```
+### PlayerWinEvent
+The event is called when a player won a game.
+
+
+**Example**
+```java
+@EventHandler
+public void onPlayerWinGame(PlayerWinEvent event) {
+    event.getPlayer().sendMessage("You have won the game " + event.getGame() + "!");
+}
+```
+### RMPlayerKilledEvent
+The event is called when a player kills an other player in game.
+
+**Example**
+```java
+@EventHandler
+public void onPlayerKilled(RMPlayerKilledEvent event) {
+    event.getKiller().sendMessage("You were killed " + event.getPlayer() + ", with "
+            + event.getTool() + " tool!");
 }
 ```
