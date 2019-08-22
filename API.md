@@ -3,6 +3,8 @@
 - [GameDeleteEvent](https://github.com/montlikadani/RageMode/wiki/API#GameDeleteEvent)
 - [GameJoinAttemptEvent](https://github.com/montlikadani/RageMode/wiki/API#GameJoinAttemptEvent) (cancellable)
 - [GameLeaveAttemptEvent](https://github.com/montlikadani/RageMode/wiki/API#GameLeaveAttemptEvent) (cancellable)
+- [SpectatorJoinToGameEvent](https://github.com/montlikadani/RageMode/wiki/API#SpectatorJoinToGameEvent)
+- [SpectatorLeaveFromGameEvent](https://github.com/montlikadani/RageMode/wiki/API#SpectatorLeaveFromGameEvent)
 - [GameStartEvent](https://github.com/montlikadani/RageMode/wiki/API#GameStartEvent)
 - [GameStopEvent](https://github.com/montlikadani/RageMode/wiki/API#GameStopEvent)
 - [PlayerKickedFromGame](https://github.com/montlikadani/RageMode/wiki/API#PlayerKickedFromGame)
@@ -48,6 +50,26 @@ The event is called when a player leave from the game.
 @EventHandler
 public void onGameLeave(GameLeaveAttemptEvent event) {
     event.getPlayer().sendMessage("You left the game " + event.getGame());
+}
+```
+### SpectatorJoinToGameEvent
+The event is called when a player want to spectator in a game.
+
+**Example**
+```java
+@EventHandler
+public void onSpecJoin(SpectatorJoinToGameEvent event) {
+    event.getPlayer().sendMessage("You have joined to " + event.getGame() + " game in spectator mode.");
+}
+```
+### SpectatorLeaveFromGameEvent
+The event is called when a spectator player leaves from a game.
+
+**Example**
+```java
+@EventHandler
+public void onSpecLeft(SpectatorLeaveFromGameEvent event) {
+    event.getPlayer().sendMessage("You has been left from " + event.getGame() + " game.");
 }
 ```
 ### GameStartEvent
