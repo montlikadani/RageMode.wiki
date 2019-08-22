@@ -38,7 +38,7 @@ _Some argument types_
 
 ***
 
-:heavy_check_mark: _From now on, you can play them without these commands._ :arrow_down:
+:heavy_check_mark: _From now on, you can play them without these commands. These commands are optional to set_ :arrow_down:
 ## Sets game time
 /rm gametime <gameName> <minutes> - Sets the time of the game. It counts in minutes.
 
