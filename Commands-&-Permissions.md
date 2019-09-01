@@ -36,6 +36,7 @@ Command | Description | Permission | Default
 /rm setlobby <_gameName_> | Sets the lobby spawn for the game. | ragemode.admin.setlobby | false
 /rm addspawn <_gameName_> | Adds a new spawn location. | ragemode.admin.addspawn | false
 /rm removespawn <_gameName_> <_id_> | Removes the game spawn from id. | ragemode.admin.removespawn | false
+/rm removespawn <_gameName_> <_all_> | Removes all spawns in the game. | ragemode.admin.removespawn | false
 /rm holostats <add/remove/tp> | Adds/remove or teleport a new hologram. | ragemode.admin.holostats | false
 /rm actionbar <_gameName_> <true/false> | Actionbar on/off which display on the game. | ragemode.admin.setactionbar | false
 /rm bossbar <_gameName_> <true/false> | Bossbar on/off which display on the game. | ragemode.admin.setbossbar | false
