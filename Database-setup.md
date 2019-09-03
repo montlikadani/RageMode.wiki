@@ -25,7 +25,7 @@ Current databases:
 - Can I change anything in this database?
   - Not tested, but it is not recommended to change it because it is possible that the server may throw a bug.
 
-### SQLite datbase
+### SQLite database
 **How do I configure to save the data to SQL database?**
 1. Find the option called `statistics` in the RageMode config.yml file and write it to `sql`.
 2. Make sure that the .db file is not protected on your system.
