@@ -1,33 +1,33 @@
 ## Events
-- [GameCreateEvent](https://github.com/montlikadani/RageMode/wiki/API#GameCreateEvent)
-- [GameDeleteEvent](https://github.com/montlikadani/RageMode/wiki/API#GameDeleteEvent)
+- [RMGameCreateEvent](https://github.com/montlikadani/RageMode/wiki/API#RMGameCreateEvent)
+- [RMGameDeleteEvent](https://github.com/montlikadani/RageMode/wiki/API#RMGameDeleteEvent)
 - [GameJoinAttemptEvent](https://github.com/montlikadani/RageMode/wiki/API#GameJoinAttemptEvent) (cancellable)
 - [GameLeaveAttemptEvent](https://github.com/montlikadani/RageMode/wiki/API#GameLeaveAttemptEvent) (cancellable)
 - [SpectatorJoinToGameEvent](https://github.com/montlikadani/RageMode/wiki/API#SpectatorJoinToGameEvent)
 - [SpectatorLeaveFromGameEvent](https://github.com/montlikadani/RageMode/wiki/API#SpectatorLeaveFromGameEvent)
-- [GameStartEvent](https://github.com/montlikadani/RageMode/wiki/API#GameStartEvent)
-- [GameStopEvent](https://github.com/montlikadani/RageMode/wiki/API#GameStopEvent)
+- [RMGameStartEvent](https://github.com/montlikadani/RageMode/wiki/API#RMGameStartEvent)
+- [RMGameStopEvent](https://github.com/montlikadani/RageMode/wiki/API#RMGameStopEvent)
 - [PlayerKickedFromGame](https://github.com/montlikadani/RageMode/wiki/API#PlayerKickedFromGame)
 - [PlayerWinEvent](https://github.com/montlikadani/RageMode/wiki/API#PlayerWinEvent)
 - [RMPlayerKilledEvent](https://github.com/montlikadani/RageMode/wiki/API#RMPlayerKilledEvent)
 
-### GameCreateEvent
+### RMGameCreateEvent
 The event is called when creates a new game.
 
 **Example**
 ```java
 @EventHandler
-public void onGameCreate(GameCreateEvent e) {
+public void onRMGameCreate(RMGameCreateEvent e) {
     // do something
 }
 ```
-### GameDeleteEvent
+### RMGameDeleteEvent
 The event is called when deletes a game.
 
 **Example**
 ```java
 @EventHandler
-public void onGameDelete(GameDeleteEvent ev) {
+public void onRMGameDelete(RMGameDeleteEvent ev) {
     // do something
 }
 ```
@@ -38,7 +38,7 @@ The event is called when a player join a game.
 ```java
 @EventHandler
 public void onGameJoin(GameJoinAttemptEvent event) {
-    event.getPlayer().sendMessage("You have joined to the game " + event.getGame());
+    event.getPlayer().sendMessage("You have joined to the game " + event.getGame().getName());
     event.setCancelled(true);
 }
 ```
@@ -49,7 +49,7 @@ The event is called when a player leave from the game.
 ```java
 @EventHandler
 public void onGameLeave(GameLeaveAttemptEvent event) {
-    event.getPlayer().sendMessage("You left the game " + event.getGame());
+    event.getPlayer().sendMessage("You left the game " + event.getGame().getName());
 }
 ```
 ### SpectatorJoinToGameEvent
@@ -59,7 +59,7 @@ The event is called when a player want to spectator in a game.
 ```java
 @EventHandler
 public void onSpecJoin(SpectatorJoinToGameEvent event) {
-    event.getPlayer().sendMessage("You have joined to " + event.getGame() + " game in spectator mode.");
+    event.getPlayer().sendMessage("You have joined to " + event.getGame().getName() + " game in spectator mode.");
 }
 ```
 ### SpectatorLeaveFromGameEvent
@@ -69,34 +69,32 @@ The event is called when a spectator player leaves from a game.
 ```java
 @EventHandler
 public void onSpecLeft(SpectatorLeaveFromGameEvent event) {
-    event.getPlayer().sendMessage("You has been left from " + event.getGame() + " game.");
+    event.getPlayer().sendMessage("You has been left from " + event.getGame().getName() + " game.");
 }
 ```
-### GameStartEvent
+### RMGameStartEvent
 The event is called when starting the game.
 
 **Example**
 ```java
 @EventHandler
-public void onGameStart(GameStartEvent event) {
-    List<String> players = event.getPlayers();
-    for (String uuids : players) {
-        Player player = Bukkit.getPlayer(UUID.fromString(uuids));
-        player.sendMessage("The game " + event.getGame() + " has started!");
+public void onRMGameStart(RMGameStartEvent event) {
+    for (PlayerManager pm : event.getPlayers()) {
+        Player player = pm.getPlayer();
+        player.sendMessage("The game " + event.getGame().getName() + " has started!");
     }
 }
 ```
-### GameStopEvent
+### RMGameStopEvent
 The event is called when a game end.
 
 **Example**
 ```java
 @EventHandler
-public void onGameStop(GameStopEvent event) {
-    List<String> players = event.getPlayers();
-    for (String uuids : players) {
-        Player player = Bukkit.getPlayer(UUID.fromString(uuids));
-        player.sendMessage("The game " + event.getGame() + " has stopped!");
+public void onRMGameStop(RMGameStopEvent event) {
+    for (PlayerManager pm : event.getPlayers()) {
+        Player player = pm.getPlayer();
+        player.sendMessage("The game " + event.getGame().getName() + " has stopped!");
     }
 }
 ```
@@ -107,7 +105,7 @@ The event is called when kicked a player from game.
 ```java
 @EventHandler
 public void onPlayerKickFromGame(PlayerKickedFromGame event) {
-    event.getTarget().sendMessage("You were kicked from " + event.getGame() + " game! By: " + event.getBySender());
+    event.getTarget().sendMessage("You were kicked from " + event.getGame().getName() + " game! By: " + event.getBySender());
 }
 ```
 ### PlayerWinEvent
@@ -118,7 +116,7 @@ The event is called when a player won a game.
 ```java
 @EventHandler
 public void onPlayerWinGame(PlayerWinEvent event) {
-    event.getPlayer().sendMessage("You have won the game " + event.getGame() + "!");
+    event.getPlayer().sendMessage("You have won the game " + event.getGame().getName() + "!");
 }
 ```
 ### RMPlayerKilledEvent
