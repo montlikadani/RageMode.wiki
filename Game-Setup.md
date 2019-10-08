@@ -25,7 +25,9 @@ _Some argument types_
 :warning: The game setting is in line, so follow it. For a command, it is written that it is already playable, so the command is not required.
 
 ## Adds a game
-/rm addgame <gameName> <maxPlayers> - Creates a game with a given name and sets up the maximum number of players.
+/rm addgame <gameName> [maxPlayers] - Creates a game with a given name.
+
+(Optional): The max players can be set from here or using `/rm maxplayers`
 
 ## Sets a lobby
 /rm setlobby <gameName> - Sets the lobby spawn to the player current location.
