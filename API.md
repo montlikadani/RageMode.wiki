@@ -1,8 +1,8 @@
 ## Events
 - [RMGameCreateEvent](https://github.com/montlikadani/RageMode/wiki/API#RMGameCreateEvent)
 - [RMGameDeleteEvent](https://github.com/montlikadani/RageMode/wiki/API#RMGameDeleteEvent)
-- [GameJoinAttemptEvent](https://github.com/montlikadani/RageMode/wiki/API#GameJoinAttemptEvent) (cancellable)
-- [GameLeaveAttemptEvent](https://github.com/montlikadani/RageMode/wiki/API#GameLeaveAttemptEvent) (cancellable)
+- [RMGameJoinAttemptEvent](https://github.com/montlikadani/RageMode/wiki/API#RMGameJoinAttemptEvent) (cancellable)
+- [RMGameLeaveAttemptEvent](https://github.com/montlikadani/RageMode/wiki/API#RMGameLeaveAttemptEvent) (cancellable)
 - [SpectatorJoinToGameEvent](https://github.com/montlikadani/RageMode/wiki/API#SpectatorJoinToGameEvent)
 - [SpectatorLeaveFromGameEvent](https://github.com/montlikadani/RageMode/wiki/API#SpectatorLeaveFromGameEvent)
 - [RMGameStartEvent](https://github.com/montlikadani/RageMode/wiki/API#RMGameStartEvent)
@@ -10,6 +10,7 @@
 - [PlayerKickedFromGame](https://github.com/montlikadani/RageMode/wiki/API#PlayerKickedFromGame)
 - [PlayerWinEvent](https://github.com/montlikadani/RageMode/wiki/API#PlayerWinEvent)
 - [RMPlayerKilledEvent](https://github.com/montlikadani/RageMode/wiki/API#RMPlayerKilledEvent)
+- [RMGameStatusChangeEvent](https://github.com/montlikadani/RageMode/wiki/API#RMGameStatusChangeEvent)
 
 ### RMGameCreateEvent
 The event is called when creates a new game.
@@ -31,24 +32,24 @@ public void onRMGameDelete(RMGameDeleteEvent ev) {
     // do something
 }
 ```
-### GameJoinAttemptEvent
+### RMGameJoinAttemptEvent
 The event is called when a player join a game.
 
 **Example**
 ```java
 @EventHandler
-public void onGameJoin(GameJoinAttemptEvent event) {
+public void onGameJoin(RMGameJoinAttemptEvent event) {
     event.getPlayer().sendMessage("You have joined to the game " + event.getGame().getName());
     event.setCancelled(true);
 }
 ```
-### GameLeaveAttemptEvent
+### RMGameLeaveAttemptEvent
 The event is called when a player leave from the game.
 
 **Example**
 ```java
 @EventHandler
-public void onGameLeave(GameLeaveAttemptEvent event) {
+public void onGameLeave(RMGameLeaveAttemptEvent event) {
     event.getPlayer().sendMessage("You left the game " + event.getGame().getName());
 }
 ```
@@ -128,5 +129,15 @@ The event is called when a player kills an other player in game.
 public void onPlayerKilled(RMPlayerKilledEvent event) {
     event.getKiller().sendMessage("You were killed " + event.getPlayer() + ", with "
             + event.getTool() + " tool!");
+}
+```
+### RMGameStatusChangeEvent 
+The event is called when changing the game status to a new.
+
+**Example**
+```java
+@EventHandler
+public void onGameStatusChange(RMGameStatusChangeEvent event) {
+    System.out.println("Game status changed to: " + event.getStatus().name());
 }
 ```
