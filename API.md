@@ -4,13 +4,15 @@
 - [RMGameJoinAttemptEvent](https://github.com/montlikadani/RageMode/wiki/API#RMGameJoinAttemptEvent) (cancellable)
 - [RMGameLeaveAttemptEvent](https://github.com/montlikadani/RageMode/wiki/API#RMGameLeaveAttemptEvent) (cancellable)
 - [SpectatorJoinToGameEvent](https://github.com/montlikadani/RageMode/wiki/API#SpectatorJoinToGameEvent)
-- [SpectatorLeaveFromGameEvent](https://github.com/montlikadani/RageMode/wiki/API#SpectatorLeaveFromGameEvent)
+- [SpectatorLeaveGameEvent](https://github.com/montlikadani/RageMode/wiki/API#SpectatorLeaveGameEvent)
 - [RMGameStartEvent](https://github.com/montlikadani/RageMode/wiki/API#RMGameStartEvent)
 - [RMGameStopEvent](https://github.com/montlikadani/RageMode/wiki/API#RMGameStopEvent)
 - [PlayerKickedFromGame](https://github.com/montlikadani/RageMode/wiki/API#PlayerKickedFromGame)
 - [PlayerWinEvent](https://github.com/montlikadani/RageMode/wiki/API#PlayerWinEvent)
 - [RMPlayerKilledEvent](https://github.com/montlikadani/RageMode/wiki/API#RMPlayerKilledEvent)
 - [RMGameStatusChangeEvent](https://github.com/montlikadani/RageMode/wiki/API#RMGameStatusChangeEvent)
+- [RMPlayerRespawnedEvent](https://github.com/montlikadani/RageMode/wiki/API#RMPlayerRespawnedEvent)
+- [RMPlayerPreRespawnEvent](https://github.com/montlikadani/RageMode/wiki/API#RMPlayerPreRespawnEvent)
 
 ### RMGameCreateEvent
 The event is called when creates a new game.
@@ -63,13 +65,13 @@ public void onSpecJoin(SpectatorJoinToGameEvent event) {
     event.getPlayer().sendMessage("You have joined to " + event.getGame().getName() + " game in spectator mode.");
 }
 ```
-### SpectatorLeaveFromGameEvent
+### SpectatorLeaveGameEvent
 The event is called when a spectator player leaves from a game.
 
 **Example**
 ```java
 @EventHandler
-public void onSpecLeft(SpectatorLeaveFromGameEvent event) {
+public void onSpecLeft(SpectatorLeaveGameEventevent) {
     event.getPlayer().sendMessage("You has been left from " + event.getGame().getName() + " game.");
 }
 ```
@@ -139,5 +141,26 @@ The event is called when changing the game status to a new.
 @EventHandler
 public void onGameStatusChange(RMGameStatusChangeEvent event) {
     System.out.println("Game status changed to: " + event.getStatus().name());
+}
+```
+### RMPlayerRespawnedEvent
+The event is called when the player respawned in game.
+
+**Example**
+```java
+@EventHandler
+public void onPlayerRespawned(RMPlayerRespawnedEvent event) {
+    event.getPlayer().sendMessage("You successfully respawned in " + event.getGame().getName() + " game!");
+}
+```
+### RMPlayerPreRespawnEvent
+The event is called when the player want to respawn in game.
+
+**Example**
+```java
+@EventHandler
+public void onPlayerPreRespawn(RMPlayerPreRespawnEvent event) {
+    event.getPlayer().sendMessage("You wanted to respawn in " + event.getGame().getName() + " game, but not.");
+    event.setCancelled(true);
 }
 ```
