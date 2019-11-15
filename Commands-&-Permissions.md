@@ -32,7 +32,7 @@ Command | Description | Permission | Default
 ## `Setup commands`
 Command | Description | Permission | Default
 ------------ | ------------- | ------------- | -------------
-/rm addgame <_gameName_> <_maxPlayers_> | Adds a new game. | ragemode.admin.addgame | false
+/rm addgame <_gameName_> [maxPlayers] | Adds a new game. | ragemode.admin.addgame | false
 /rm setlobby <_gameName_> | Sets the lobby spawn for the game. | ragemode.admin.setlobby | false
 /rm addspawn <_gameName_> | Adds a new spawn location. | ragemode.admin.addspawn | false
 /rm removespawn <_gameName_> <_id_> | Removes the game spawn from id. | ragemode.admin.removespawn | false
@@ -44,6 +44,8 @@ Command | Description | Permission | Default
 /rm globalmessages <_gameName_> <true/false> | Global messages on/off which showing death or other messages. | ragemode.admin.setglobalmessages | false
 /rm lobbydelay <_gameName_> < seconds> | Lobby waiting time in seconds. | ragemode.admin.setlobbydelay | false
 /rm removegame <_gameName_> | Removes the specified game. | ragemode.admin.removegame | false
+/rm maxplayers <_gameName_> <_maxPlayers_> | Modifies the maxplayers value for the game. | ragemode.admin.maxplayers | false
+/rm minplayers <_gameName_> <_minPlayers_> | Modifies the minplayers value for the game. | ragemode.admin.minplayers | false
 
 ### Other permissions
 - **ragemode.vip** - Gives access to the VIP functions.
