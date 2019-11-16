@@ -35,4 +35,4 @@ If you want to give potion effect reward to player when a player killed an anoth
 
 Usage of effects: `effect:<effectName>:<durationInSeconds>:<amplifier>`
 
-Effect types found in https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html
+Effect types found in [PotionEffectTypes](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html) site
