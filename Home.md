@@ -17,4 +17,4 @@ If you want to fix the listed or **Issues** page bugs/enchancements, you can edi
 Before reporting a bug or issue, please make sure that the issue is actually being caused by or related to RageMode. I get a lot of reports which are caused by other software - please double check!
 
 ### GitHub
-- Bugs or issues should be reported using the [GitHub Issues](https://github.com/montlikadani/RageMode/issues) tab.
+- Bugs/suggestions should be reported using the [GitHub Issues](https://github.com/montlikadani/RageMode/issues) tab.
