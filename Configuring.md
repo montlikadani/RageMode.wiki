@@ -5,3 +5,4 @@ Indexes:
 - [Configuring-Bonuses](https://github.com/montlikadani/RageMode/wiki/Using-Bonuses)
 - [Database-Setup](https://github.com/montlikadani/RageMode/wiki/Database-setup)
 - [Game-Setup](https://github.com/montlikadani/RageMode/wiki/Game-Setup)
+- [AcionbarBossbar-Actions](https://github.com/montlikadani/RageMode/wiki/Actionbar-&-Bossbar-actions)
