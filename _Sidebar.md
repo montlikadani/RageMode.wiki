@@ -14,6 +14,7 @@
       <li><a href="https://github.com/montlikadani/RageMode/wiki/Using-Bonuses">Bonuses</a></li>
       <li><a href="https://github.com/montlikadani/RageMode/wiki/Database-setup">Database</a></li>
       <li><a href="https://github.com/montlikadani/RageMode/wiki/Game-Setup">Game</a></li>
+      <li><a href="https://github.com/montlikadani/RageMode/wiki/Actionbar-&-Bossbar-actions">Actionbar & Bossbar actions</a></li>
     </ul>
   </li>
 </ul>
