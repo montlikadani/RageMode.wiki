@@ -10,8 +10,10 @@
   </li>
   <li><a href="Configuring"><b>Configuring</b></a>
     <ul>
-      <li><a href="Commands-&-Permissions---User_commands">User commands</a></li>
-      <li><a href="Commands-&-Permissions---Admin_commands">Admin commands</a></li>
+      <li><a href="https://github.com/montlikadani/RageMode/wiki/Configuring-Rewards">Rewards</a></li>
+      <li><a href="https://github.com/montlikadani/RageMode/wiki/Using-Bonuses">Bonuses</a></li>
+      <li><a href="https://github.com/montlikadani/RageMode/wiki/Database-setup">Database</a></li>
+      <li><a href="https://github.com/montlikadani/RageMode/wiki/Game-Setup">Game</a></li>
     </ul>
   </li>
 </ul>
