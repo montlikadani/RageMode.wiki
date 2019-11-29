@@ -9,16 +9,14 @@ Bossbar action types:
 - start
 - stop
 
-Means:
+Meaning:
 - join: when the player joins to a game and send a bar
 - start: when the game has started
 - stop: when the game has end
 - leave: when the player left from the game
 
-Example usage:
-
-[ ] - optional
-
+Example usage:<br/>
+[ ] - optional<br/>
 < > - required
 
 > <_actionType_>:<_Text_>:[barColor]:[barStyle]:[secondsToRemove]
@@ -30,6 +28,5 @@ bossbar-messages:
 ```
 ⬆️ This will send a bossbar to the player, and will removes in 4 seconds.
 
-Bossbar styles: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/boss/BarStyle.html
-
+Bossbar styles: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/boss/BarStyle.html<br/>
 Bossbar colors: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/boss/BarColor.html
