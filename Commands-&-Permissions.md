@@ -1,7 +1,5 @@
-[ ] = optional arguments
-
-( ) = command abbreviations
-
+[ ] = optional arguments<br/>
+( ) = command abbreviations<br/>
 < > = required arguments
 
 ## `User commands`
