@@ -1,3 +1,7 @@
 This is the distribution page for the configuration.
 
 Indexes:
+- [Configuring-Rewards](https://github.com/montlikadani/RageMode/wiki/Configuring-Rewards)
+- [Configuring-Bonuses](https://github.com/montlikadani/RageMode/wiki/Using-Bonuses)
+- [Database-Setup](https://github.com/montlikadani/RageMode/wiki/Database-setup)
+- [Game-Setup](https://github.com/montlikadani/RageMode/wiki/Game-Setup)
