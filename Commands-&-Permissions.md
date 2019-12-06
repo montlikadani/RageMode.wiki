@@ -30,7 +30,7 @@ Command | Description | Permission | Default
 ## `Setup commands`
 Command | Description | Permission | Default
 ------------ | ------------- | ------------- | -------------
-/rm addgame <_gameName_> [maxPlayers] | Adds a new game. | ragemode.admin.addgame | false
+/rm addgame <_gameName_> [maxPlayers] [minPlayers] | Adds a new game. | ragemode.admin.addgame | false
 /rm setlobby <_gameName_> | Sets the lobby spawn for the game. | ragemode.admin.setlobby | false
 /rm addspawn <_gameName_> | Adds a new spawn location. | ragemode.admin.addspawn | false
 /rm removespawn <_gameName_> <_id_> | Removes the game spawn from id. | ragemode.admin.removespawn | false
