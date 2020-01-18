@@ -9,9 +9,9 @@ Currently supported bonus types:
 
 ### How to use these?
 
-> [] - optional
+> [ ] - optional
 
-> <> - required
+> < > - required
 
 It's easy to use, create any line of bonus, just follow this instruction.
 
@@ -21,6 +21,8 @@ If you want to give point reward to player when a player killed an another playe
 
     list:
     - "points:15"
+
+---
 
 If you want to give potion effect reward to player when a player killed an another player, will adding effect to the killer.
 
@@ -33,6 +35,8 @@ Usage of effects: `effect:<effectName>:[durationInSeconds]:[amplifier]`
 
 Effect types found in [PotionEffectTypes](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html) site
 
+---
+
 If you want to play a sound to the player with the given sound, use:
 
 **Example**
@@ -41,6 +45,10 @@ If you want to play a sound to the player with the given sound, use:
     - "sound:block_anvil_break;1;2"
 
 Usage: `sound:<SoundName>;[volume];[pitch]`
+
+Sound lists: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
+
+---
 
 ### How can I use per-line chances (random)? (Optional)
 The per-line chances every options supports what is on the list.
