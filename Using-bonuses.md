@@ -3,21 +3,17 @@
 The list of bonus types found in configuration in the bonuses section.
 
 Currently supported bonus types:
-> effect
-
-> points
+- effect
+- sound
+- points
 
 ### How to use these?
 
+> [] - optional
+
+> <> - required
+
 It's easy to use, create any line of bonus, just follow this instruction.
-
-First, you can modify the chance of the kill bonuses, so bonuses are randomly activated.
-
-**Example**
-
-    chance: 60
-
-Bonus lists are coming now!
 
 If you want to give point reward to player when a player killed an another player, will add double bonus points to the killer.
 
@@ -33,6 +29,26 @@ If you want to give potion effect reward to player when a player killed an anoth
     list:
     - "effect:regeneration:20:2"
 
-Usage of effects: `effect:<effectName>:<durationInSeconds>:<amplifier>`
+Usage of effects: `effect:<effectName>:[durationInSeconds]:[amplifier]`
 
 Effect types found in [PotionEffectTypes](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html) site
+
+If you want to play a sound to the player with the given sound, use:
+
+**Example**
+
+    list:
+    - "sound:block_anvil_break;1;2"
+
+Usage: `sound:<SoundName>;[volume];[pitch]`
+
+### How can I use per-line chances (random)? (Optional)
+The per-line chances every options supports what is on the list.
+
+**Example**
+
+    list:
+    - "chance:25_points:15"
+    - "chance:15_effect:regeneration;30"
+
+This will give a 25% chance of triggering points and a 15% chance of triggering effects.
