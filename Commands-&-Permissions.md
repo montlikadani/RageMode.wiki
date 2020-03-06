@@ -18,6 +18,7 @@ Command | Description | Permission | Default
 Command | Description | Permission | Default
 ------------ | ------------- | ------------- | -------------
 /rm reload | Reload the configuration and plugin. | ragemode.admin.reload | false
+/rm convertdatabase <tpye_> | Converts the current database to the given. | ragemode.admin.convertdatabase | false
 /rm resetstats [player] | Reset the specified player statistic. | ragemode.admin.stats.reset | false
 /rm signupdate <gameName/all> | Updates manually the signs. | ragemode.admin.signupdate | false
 /rm stop <_gameName_> | Stops the specified game. | ragemode.admin.stopgame | false
