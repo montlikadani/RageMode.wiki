@@ -6,6 +6,7 @@ Currently supported bonus types:
 - effect
 - sound
 - points
+- givegameitem
 
 ### How to use these?
 
@@ -23,7 +24,6 @@ If you want to give point reward to player when a player killed an another playe
     - "points:15"
 
 ---
-
 If you want to give potion effect reward to player when a player killed an another player, will adding effect to the killer.
 
 **Example**
@@ -37,6 +37,16 @@ Effect types found in [PotionEffectTypes](https://hub.spigotmc.org/javadocs/bukk
 
 ---
 
+If you want to give a game-item to the player if he/she killed someone in game, use:
+
+**Example**
+
+    list:
+    - "chance:50_givegameitem:grenade:3"
+    - "givegameitem:grenade"
+    - "chance:45_givegameitem:combataxe"
+
+---
 If you want to play a sound to the player with the given sound, use:
 
 **Example**
