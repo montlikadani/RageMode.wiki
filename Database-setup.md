@@ -35,3 +35,6 @@ Current databases:
 - Can I change anything in this database?
   - I don't think it is possible to change anything in the file, but it is not recommended as it may cause problems with the plugin.
   - How do I view a player's stats if I can't view the file? - Use `/rm stats [playerName]`
+
+### _Tip_
+You can use the `/rm convertdatabase` to convert the current database to the given one.
