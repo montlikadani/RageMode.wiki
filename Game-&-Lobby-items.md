@@ -87,6 +87,9 @@ lobbyitems:
 
 - Now you need a GUI type to see which menu to open when clicked by the player.
 
+**Available types:**
+> - potioneffects
+
 ```
 lobbyitems:
   shopitem:
@@ -104,14 +107,6 @@ lobbyitems:
           item: potion
           name: "&aBuy potion effects"
           type: potioneffects
-          gui:
-            title: "&2Buy potion effects"
-            fillEmptyFields: green_stained_glass_pane
-            size: 9
-            items:
-              slot-1:
-                item: nether_star
-                name: "&6Speed"
 ```
 
 - You can adjust the cost of the item, how much money or points it should be.
