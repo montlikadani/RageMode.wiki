@@ -157,8 +157,8 @@ lobbyitems:
 - Finally, various (not-registered) commands can be set to close the GUI or return to the home menu, and so on.
 
 **Available commands:**
-> mainpage
-> close
+> - mainpage<br>
+> - close
 
 ```
 lobbyitems:
