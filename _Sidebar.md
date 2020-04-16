@@ -11,6 +11,7 @@
   <li><a href="Configuring"><b>Configuring</b></a>
     <ul>
       <li><a href="https://github.com/montlikadani/RageMode/wiki/Configuring-Rewards">Rewards</a></li>
+      <li><a href="https://github.com/montlikadani/RageMode/wiki/Game-&-Lobby-items">Game & Lobby items</a></li>
       <li><a href="https://github.com/montlikadani/RageMode/wiki/Using-Bonuses">Bonuses</a></li>
       <li><a href="https://github.com/montlikadani/RageMode/wiki/Database-setup">Database</a></li>
       <li><a href="https://github.com/montlikadani/RageMode/wiki/Game-Setup">Game</a></li>
