@@ -39,6 +39,8 @@ There is a shop GUI settings in the "shopitem" section. _Lots of things._
 **How to create a GUI?**<br>
 Well, you can’t create it because if you want to create a shop item, you have to immediately add what you want.
 
+Inventory positions here: http://redditpublic.com/images/b/b2/Items_slot_number.png
+
 So:
 - We need to enter the main title of the GUI.
 - You have to specify the size of the gui, how big you want (maximum value 54)
