@@ -1,5 +1,9 @@
 Default configurations can be found [here](https://github.com/montlikadani/RageMode/blob/master/src/main/resources/items.yml)
 
+**Tips**
+> - All of items name and lore is optional, so it is not required to specify.<br>
+> - If you click on the items multiple times in the GUI, you will get double amount, but the price will also increase.
+
 # Game Items
 Game items cannot be modified because it would not make sense and would not even work. But the item name, slot in the toolbar (inventory), lore, and other things can be set, but not all.
 
@@ -214,6 +218,3 @@ lobbyitems:
                 lore:
                 - "&7The potion effects will automatically apply when the game started."
 ```
-
-**Tips**
-> All of items name and lore is optional, so it is not required to specify.
