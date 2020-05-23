@@ -89,6 +89,8 @@ lobbyitems:
 
 **Available types:**
 > - potioneffects
+> - gameitems
+> - itemtrails
 
 ```
 lobbyitems:
@@ -106,7 +108,7 @@ lobbyitems:
         slot-13:
           item: potion
           name: "&aBuy potion effects"
-          type: potioneffects
+          category: potioneffects
 ```
 
 - You can adjust the cost of the item, how much money or points it should be.
@@ -134,7 +136,7 @@ lobbyitems:
         slot-13:
           item: potion
           name: "&aBuy potion effects"
-          type: potioneffects
+          category: potioneffects
           gui:
             title: "&2Buy potion effects"
             fillEmptyFields: green_stained_glass_pane
@@ -152,7 +154,7 @@ lobbyitems:
 - Finally, various (not-registered) commands can be set to close the GUI or return to the home menu, and so on.
 
 **Available commands:**
-> - mainpage<br>
+> - main<br>
 > - close
 
 ```
@@ -171,7 +173,7 @@ lobbyitems:
         slot-13:
           item: potion
           name: "&aBuy potion effects"
-          type: potioneffects
+          category: potioneffects
           gui:
             title: "&2Buy potion effects"
             fillEmptyFields: green_stained_glass_pane
@@ -201,7 +203,7 @@ lobbyitems:
         slot-13:
           item: potion
           name: "&aBuy potion effects"
-          type: potioneffects
+          category: potioneffects
           gui:
             title: "&2Buy potion effects"
             fillEmptyFields: green_stained_glass_pane
@@ -213,3 +215,6 @@ lobbyitems:
                 lore:
                 - "&7The potion effects will automatically apply when the game started."
 ```
+
+**If you want another type of category, change the `category` to another one and configure it. See `#Available types` section** ⬆️<br>
+If you don't know how to, then read this page again and follow the examples in the file.
