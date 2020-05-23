@@ -118,8 +118,6 @@ lobbyitems:
 > [ ] - optional<br>
 > <potion_effect_name>:[durationInSeconds]:[amplifier]
 
-Potion effect types: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html
-
 ```
 lobbyitems:
   shopitem:
@@ -218,3 +216,7 @@ lobbyitems:
 
 **If you want another type of category, change the `category` to another one and configure it. See `#Available types` section** ⬆️<br>
 If you don't know how to, then read this page again and follow the examples in the file.
+
+**Misc**<br>
+- [Available trail effects](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html)
+- [Potion effect types](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html)
