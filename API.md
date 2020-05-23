@@ -13,6 +13,7 @@
 - [RMGameStatusChangeEvent](https://github.com/montlikadani/RageMode/wiki/API#RMGameStatusChangeEvent)
 - [RMPlayerRespawnedEvent](https://github.com/montlikadani/RageMode/wiki/API#RMPlayerRespawnedEvent)
 - [RMPlayerPreRespawnEvent](https://github.com/montlikadani/RageMode/wiki/API#RMPlayerPreRespawnEvent)
+- [RMPlayerBuyFromShopEvent](https://github.com/montlikadani/RageMode/wiki/API#RMPlayerBuyFromShopEvent)
 
 ### RMGameCreateEvent
 The event is called when creates a new game.
@@ -162,5 +163,16 @@ The event is called when the player want to respawn in game.
 public void onPlayerPreRespawn(RMPlayerPreRespawnEvent event) {
     event.getPlayer().sendMessage("You wanted to respawn in " + event.getGame().getName() + " game, but not.");
     event.setCancelled(true);
+}
+```
+### RMPlayerBuyFromShopEvent
+This event is called when a player bought from lobby shop.
+
+**Example**
+```java
+@EventHandler
+public void onPlayerBuyFromShop(RMPlayerBuyFromShopEvent e) {
+    if (e.getElements().getItem() != null)
+        e.getPlayer().sendMessage("You bought an item " + e.getElements().getItem());
 }
 ```
