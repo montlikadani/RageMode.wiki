@@ -31,6 +31,13 @@ gameitems:
   grenade:
     amount: 2
 ```
+
+There is a `velocity` setting in some items. It is used to throw the item more fastest.
+```
+gameitems:
+  flash:
+    velocity: 3.0
+```
 ---
 # Lobby items
 The lobby items can’t be modified completely either, because that also breaks the game, only a few can be modified.
