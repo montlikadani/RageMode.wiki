@@ -52,7 +52,7 @@ If you want to play a sound to the player with the given sound, use:
 **Example**
 
     list:
-    - "sound:block_anvil_break;1;2"
+    - "sound:block_anvil_break:1:2"
 
 Usage: `sound:<SoundName>;[volume];[pitch]`
 
