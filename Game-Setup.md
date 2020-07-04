@@ -81,7 +81,7 @@ Description:
 *Setup*<br>
 Follow these commands to your game is be zombies.
 
-1. Change the game type or add a new game by typing: `/rm setgametype zombie` or (/rm addgame)
+1. Change the game type or add a new game by typing: `/rm setgametype game zombie` or (/rm addgame)
 2. Add some zombie spawn locations by executing: `/rm addzombiespawn`
     - If you want to remove a zombie spawn just use: `/rm removezombiespawn`
     - If you want you can specify only 1 spawn for zombies
