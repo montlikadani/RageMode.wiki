@@ -2,17 +2,17 @@
 Here you find all the information about setting up the game. The game must be set up with the following commands:
 
 ### Index
-- [adds a game](https://github.com/montlikadani/RageMode/wiki/Setup#adds-a-game)
-- [area](https://github.com/montlikadani/RageMode/wiki/Setup#area)
-- [sets a lobby](https://github.com/montlikadani/RageMode/wiki/Setup#sets-a-lobby)
-- [sets lobby delay](https://github.com/montlikadani/RageMode/wiki/Setup#sets-lobby-delay)
-- [adds spawn points](https://github.com/montlikadani/RageMode/wiki/Setup#adds-spawn-points)
-- [sets game time](https://github.com/montlikadani/RageMode/wiki/Setup#sets-game-time)
-- [sets global messages](https://github.com/montlikadani/RageMode/wiki/Setup#sets-global-messages)
-- [sets actionbar](https://github.com/montlikadani/RageMode/wiki/Setup#sets-actionbar)
-- [sets bossbar](https://github.com/montlikadani/RageMode/wiki/Setup#sets-bossbar)
-- [create/remove hologram](https://github.com/montlikadani/RageMode/wiki/Setup#createremove-hologram)
-- [zombie apocalypse](https://github.com/montlikadani/RageMode/wiki/Setup#zombie-apocalypse)
+- [adds a game](https://github.com/montlikadani/RageMode/wiki/Game-Setup#adds-a-game)
+- [area](https://github.com/montlikadani/RageMode/wiki/Game-Setup#area)
+- [sets a lobby](https://github.com/montlikadani/RageMode/wiki/Game-Setup#sets-a-lobby)
+- [sets lobby delay](https://github.com/montlikadani/RageMode/wiki/Game-Setup#sets-lobby-delay)
+- [adds spawn points](https://github.com/montlikadani/RageMode/wiki/Game-Setup#adds-spawn-points)
+- [sets game time](https://github.com/montlikadani/RageMode/wiki/Game-Setup#sets-game-time)
+- [sets global messages](https://github.com/montlikadani/RageMode/wiki/Game-Setup#sets-global-messages)
+- [sets actionbar](https://github.com/montlikadani/RageMode/wiki/Game-Setup#sets-actionbar)
+- [sets bossbar](https://github.com/montlikadani/RageMode/wiki/Game-Setup#sets-bossbar)
+- [create/remove hologram](https://github.com/montlikadani/RageMode/wiki/Game-Setup#createremove-hologram)
+- [zombie apocalypse](https://github.com/montlikadani/RageMode/wiki/Game-Setup#zombie-apocalypse)
 
 _Some argument types_
 
