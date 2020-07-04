@@ -34,8 +34,11 @@ Command | Description | Permission
 /rm addgame <_gameName_> [maxPlayers] [minPlayers] | Adds a new game. | ragemode.admin.addgame
 /rm setlobby <_gameName_> | Sets the lobby spawn for the game. | ragemode.admin.setlobby
 /rm addspawn <_gameName_> | Adds a new spawn location. | ragemode.admin.addspawn
-/rm removespawn <_gameName_> <_id_> | Removes the game spawn from id. | ragemode.admin.removespawn
+/rm addzombiespawn <_gameName_> | Adds a new zombie spawn location. | ragemode.admin.addzombiespawn
+/rm removespawn <_gameName_> <_id_> | Removes the game spawn by id. | ragemode.admin.removespawn
+/rm removezombiespawn <_gameName_> <_id_> | Removes the game zombie spawn by id. | ragemode.admin.removezombiespawn
 /rm removespawn <_gameName_> <_all_> | Removes all spawns in the game. | ragemode.admin.removespawn
+/rm setgametype <_gameName_> <_gameType_> | Sets the game type. | ragemode.admin.setgametype
 /rm holostats <add/remove/tp> | Adds/remove or teleport a new hologram. | ragemode.admin.holostats
 /rm actionbar <_gameName_> <true/false> | Actionbar on/off which display on the game. | ragemode.admin.setactionbar
 /rm bossbar <_gameName_> <true/false> | Bossbar on/off which display on the game. | ragemode.admin.setbossbar
