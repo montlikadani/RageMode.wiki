@@ -5,6 +5,7 @@ In PAPI placeholders: https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Plac
 * %ragemode_axe_kills% - Shows the player axe kills
 * %ragemode_explosion_kills% - Shows the player explosion kills
 * %ragemode_knife_kills% - Shows the player knife kills
+* %ragemode_zombie_kills% - Returns how many zombies are killed
 * %ragemode_deaths% - Shows the player deaths
 * %ragemode_axe_deaths% - Shows the player axe deaths
 * %ragemode_direct_arrow_deaths% - Shows the player direct arrow deaths
