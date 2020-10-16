@@ -63,7 +63,7 @@ _Some argument types_
 /rm bossbar <gameName> <true|false> - If this is set, the player gets a bossbar message, for example, if he/she gets points or joined the game. This is also not necessary because it exists in the configuration.
 
 ## Create/remove hologram
-:warning: This requires the [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) plugin!
+(Optional) [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) supported. By default RageMode plugin using armor stands to make holograms.
 
 /rm holostats add/remove - Add/remove a hologram. You can create more, as they are saved to a file so that it will not be lost after the server restarts.
 
