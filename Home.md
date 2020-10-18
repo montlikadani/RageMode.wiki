@@ -6,7 +6,7 @@ Welcome to the RageMode wiki! Here you can find the most important information a
 DEV. & latest versions can be found on [GitHub Releases](https://github.com/montlikadani/RageMode/releases).
 
 ## Setup
-The game setup can be found on [Setup](https://github.com/montlikadani/RageMode/wiki/Setup) page.
+The game setup can be found on [Setup](https://github.com/montlikadani/RageMode/wiki/Game-Setup) page.
 
 ## Support
 The source code is free, so you can modify it.
