@@ -10,7 +10,7 @@ Game items cannot be modified because it would not make sense and would not even
 **Some settings that are not understood:**<br>
 There is a "damage" value in the rageKnife material that causes damage to the player if the killer hit that victim. This is usually left at a high value beyond the player’s maximum health because the knife is deadly! Otherwise, this can be useful for servers with a maximum health of 20 or greater.
 
-```
+```yml
 gameitems:
   rageKnife:
     damage: 25
@@ -18,7 +18,7 @@ gameitems:
 
 There is a "custom-name" text type specified. This makes it give a holographic name to the grenade when the player has dropped the grenade. If this is not specified or the name is blank, it will not be displayed.
 
-```
+```yml
 gameitems:
   grenade:
     custom-name: "&8Grenade"
@@ -26,14 +26,14 @@ gameitems:
 
 The "amount" setting is used to set how many grenades to give players by default once the game has started.
 
-```
+```yml
 gameitems:
   grenade:
     amount: 2
 ```
 
 There is a `velocity` setting in some items. It is used to throw the item more fastest.
-```
+```yml
 gameitems:
   flash:
     velocity: 3.0
@@ -56,7 +56,7 @@ So:
 - We need to enter the main title of the GUI.
 - You have to specify the size of the gui, how big you want (maximum value 54)
 
-```
+```yml
 lobbyitems:
   shopitem:
     item: emerald
@@ -74,7 +74,7 @@ lobbyitems:
 - In the items section, enter the slot number. If no slot number is specified, AIR or the filler object will be displayed.
 
 
-```
+```yml
 lobbyitems:
   shopitem:
     item: emerald
@@ -99,7 +99,7 @@ lobbyitems:
 > - gameitems
 > - itemtrails
 
-```
+```yml
 lobbyitems:
   shopitem:
     item: emerald
@@ -125,7 +125,7 @@ lobbyitems:
 > [ ] - optional<br>
 > <potion_effect_name>:[durationInSeconds]:[amplifier]
 
-```
+```yml
 lobbyitems:
   shopitem:
     item: emerald
@@ -162,7 +162,7 @@ lobbyitems:
 > - main<br>
 > - close
 
-```
+```yml
 lobbyitems:
   shopitem:
     item: emerald
@@ -192,7 +192,7 @@ lobbyitems:
 
 - You can specify items that do nothing when clicked.
 
-```
+```yml
 lobbyitems:
   shopitem:
     item: emerald
