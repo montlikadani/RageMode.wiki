@@ -72,7 +72,7 @@ The event is called when a spectator player leaves from a game.
 **Example**
 ```java
 @EventHandler
-public void onSpecLeft(SpectatorLeaveGameEventevent) {
+public void onSpecLeft(SpectatorLeaveGameEvent event) {
     event.getPlayer().sendMessage("You has been left from " + event.getGame().getName() + " game.");
 }
 ```
@@ -83,7 +83,7 @@ The event is called when starting the game.
 ```java
 @EventHandler
 public void onRMGameStart(RMGameStartEvent event) {
-    for (PlayerManager pm : event.getPlayers()) {
+    for (PlayerManager pm : event.getGame().getPlayersFromList()) {
         Player player = pm.getPlayer();
         player.sendMessage("The game " + event.getGame().getName() + " has started!");
     }
@@ -96,7 +96,7 @@ The event is called when a game end.
 ```java
 @EventHandler
 public void onRMGameStop(RMGameStopEvent event) {
-    for (PlayerManager pm : event.getPlayers()) {
+    for (PlayerManager pm : event.getGame().getPlayersFromList()) {
         Player player = pm.getPlayer();
         player.sendMessage("The game " + event.getGame().getName() + " has stopped!");
     }
@@ -131,7 +131,7 @@ The event is called when a player kills an other player in game.
 @EventHandler
 public void onPlayerKilled(RMPlayerKilledEvent event) {
     event.getKiller().sendMessage("You were killed " + event.getPlayer() + ", with "
-            + event.getTool() + " tool!");
+            + event.getTool().toString() + " tool!");
 }
 ```
 ### RMGameStatusChangeEvent 
@@ -173,6 +173,6 @@ This event is called when a player bought from lobby shop.
 @EventHandler
 public void onPlayerBuyFromShop(RMPlayerBuyFromShopEvent e) {
     if (e.getElements().getItem() != null)
-        e.getPlayer().sendMessage("You bought an item " + e.getElements().getItem());
+        e.getPlayer().sendMessage("You bought an item " + e.getElements().getItem().getDisplayName());
 }
 ```
