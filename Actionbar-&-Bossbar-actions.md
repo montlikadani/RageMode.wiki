@@ -22,7 +22,7 @@ Example usage:<br/>
 > <_actionType_>:<_Text_>:[barColor]:[barStyle]:[secondsToRemove]
 
 ```
-bossbar-messages:
+message-actions:
   actions:
   - "join:&bWelcome&a %player%&b to the&c %game%&b game!:green:segmented_12:4"
 ```
