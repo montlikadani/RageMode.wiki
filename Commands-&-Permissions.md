@@ -43,7 +43,6 @@ Command | Description | Permission
 /rm actionbar <_gameName_> <true/false> | Actionbar on/off which display on the game. | ragemode.admin.setactionbar
 /rm bossbar <_gameName_> <true/false> | Bossbar on/off which display on the game. | ragemode.admin.setbossbar
 /rm gametime <_gameName_> <_minutes_> | Adding game time (in minutes) to game. | ragemode.admin.setgametime
-/rm globalmessages <_gameName_> <true/false> | Global messages on/off which showing death or other messages. | ragemode.admin.setglobalmessages
 /rm lobbydelay <_gameName_> < seconds> | Lobby waiting time in seconds. | ragemode.admin.setlobbydelay
 /rm removegame <_gameName_> | Removes the specified game. | ragemode.admin.removegame
 /rm maxplayers <_gameName_> <_maxPlayers_> | Modifies the maxplayers value for the game. | ragemode.admin.maxplayers
