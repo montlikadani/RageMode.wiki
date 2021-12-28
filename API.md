@@ -1,3 +1,46 @@
+### RageMode API
+You can manually add the jar file to your build path as a library or you can use jitpack repository site to download the artifact and javadocs.
+
+### For javadoc
+**Manually included into build path**
+- Download the RageMode jar file and add this jar to Javadoc Location
+- Rebuild and refresh the project
+
+**Using one of build environment**
+- During the building of the project the javadoc will be included automatically to the dependencies.
+
+### Maven
+```xml
+<repositories>
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
+
+<dependencies>
+    <dependency>
+        <groupId>com.github.montlikadani</groupId>
+        <artifactId>RageMode</artifactId>
+        <version>LATEST</version> <!-- Change the LATEST to the current version of this plugin -->
+        <scope>provided</scope>
+    </dependency>
+</dependencies>
+```
+
+### Gradle
+```gradle
+repositories {
+    maven { 
+        url 'https://jitpack.io' 
+    }
+}
+
+dependencies {
+    implementation 'com.github.montlikadani:RageMode:LATEST' // Change the LATEST to the current version of this plugin
+}
+```
+
 ## Events
 - [RMGameCreateEvent](https://github.com/montlikadani/RageMode/wiki/API#RMGameCreateEvent)
 - [RMGameDeleteEvent](https://github.com/montlikadani/RageMode/wiki/API#RMGameDeleteEvent)
